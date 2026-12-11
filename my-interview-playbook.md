@@ -19,13 +19,14 @@ Your personal cheat sheet for Yoodli assessments and real interviews. Write it i
 ## Phrases that work for me
 
 - "I expect this to print ___, because ___."
-- 
+- "I predict that this will print ____ because ___."
+- "This logic bug is cause by line ___ because ___."
 
 ## When I'm stuck
 
 - "Here's what I know… so my best guess is… next I'd check…"
-- 
+- Keeping trace of all the values as they go throughout the program in my head, identity any possible places where it could go wrong and focus there.
 
 ## Reminders before an interview
 
-- 
+- Be calm, confident, focus on how you want to present yourself and know the type of impressions you want to leave. Don't try to rush through it, think and take a quick second before answering.
